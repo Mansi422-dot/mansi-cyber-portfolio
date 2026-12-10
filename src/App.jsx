@@ -128,17 +128,15 @@ function App() {
           <div className="hero-meta"><span><Activity size={14}/> BUILD • TEST • LEARN</span><span><LockKeyhole size={14}/> ETHICAL SECURITY</span></div>
         </div>
         <div className="hero-visual">
-          <div className="visual-label label-top"><span className="tiny-dot"/> DIGITAL SECURITY ENVIRONMENT <b>INTERACTIVE MODEL</b></div>
           <div className="orb-wrap">
             <Canvas camera={{ position: [0, 0, 5.8], fov: 42 }} dpr={[1, 1.7]}>
               <OrbitalScene />
               <OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={0.28} minPolarAngle={Math.PI / 2.7} maxPolarAngle={Math.PI / 1.7}/>
             </Canvas>
-            <div className="orbit-caption"><span>FIG 01 / DIGITAL DEFENSE</span><span>INTERACTIVE 3D MODEL</span></div>
           </div>
           <div className="floating-card card-a"><span className="card-icon"><Radar size={16}/></span><div><small>FOCUS AREA</small><strong>Attack Surface</strong></div><span className="card-signal"/></div>
           <div className="floating-card card-b"><span className="card-icon violet"><Fingerprint size={16}/></span><div><small>APPROACH</small><strong>Security by Design</strong></div></div>
-          <div className="visual-coordinates">PUNE, INDIA <span> / PERSONAL LAB</span></div>
+          <div className="visual-coordinates">PUNE, INDIA</div>
         </div>
         <button className="scroll-cue" onClick={() => go('about')}><span>SCROLL TO EXPLORE</span><ArrowDown size={15}/></button>
       </section>
@@ -177,7 +175,6 @@ function App() {
             </motion.button>;
           })}
         </div>
-        <div className="project-note"><Terminal size={16}/><span>Project details, repository URLs and verified outcomes can be edited in <code>src/App.jsx</code>.</span></div>
       </section>
 
       <section id="experience" className="section content-section">
@@ -228,7 +225,7 @@ function App() {
         <div className="credentials-grid">
           <div className="glass-panel credential-panel"><div className="eyebrow">EDUCATION</div><h3>Symbiosis Skills and Professional University</h3><p>B.Tech, Computer Science & IT — Cyber Security</p><strong>CGPA 8.89/10 · 2023–2027</strong><div className="credential-sub"><b>Narayana Jr. College</b><span>HSC · 96.5%</span></div><div className="credential-sub"><b>Sanskriti School (CBSE)</b><span>SSC · 98.4%</span></div></div>
           <div className="glass-panel credential-panel"><div className="eyebrow">CERTIFICATIONS</div><div className="credential-chips"><span>SOC L1 — TryHackMe</span><span>CyberSec101 — TryHackMe</span><span>PreSecurity — TryHackMe</span><span>Python Essentials 1 & 2 — Cisco Networking Academy</span><span>Google Cloud Computing Foundations</span><span>Network Security — Coursera</span><span>Foundations of Cybersecurity — Coursera</span><span>Managing Security Risks — Coursera</span><span>Cybersecurity Bootcamp — Udemy</span></div></div>
-          <div className="glass-panel credential-panel"><div className="eyebrow">RESPONSIBLE DISCLOSURE / HALL OF FAME</div><div className="recognition-grid"><span>University of Strasbourg</span><span>Wageningen University (WUR)</span><span>CERT-In</span><span>SWITCH-CERT</span><span>Duke University</span><span>UC Berkeley</span></div><p className="fine-print">Recognition names are transcribed from the existing dashboard. Add public Hall of Fame or acknowledgement URLs before publication where possible.</p></div>
+          <div className="glass-panel credential-panel"><div className="eyebrow">RESPONSIBLE DISCLOSURE / HALL OF FAME</div><div className="recognition-grid"><span>University of Strasbourg</span><span>Wageningen University (WUR)</span><span>CERT-In</span><span>SWITCH-CERT</span><span>Duke University</span><span>UC Berkeley</span></div></div>
         </div>
       </section>
 
